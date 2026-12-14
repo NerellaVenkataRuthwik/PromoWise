@@ -1,0 +1,121 @@
+customer_id,customer_name,preferred_store_id,preferred_store,city,customer_segment,age,avg_monthly_spend_inr,loyalty_tier
+C0001,Customer 001,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,30,5745,Silver
+C0002,Customer 002,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,62,1857,Silver
+C0003,Customer 003,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,37,14724,Silver
+C0004,Customer 004,ST02,Hyderabad North,Hyderabad,Snack Lover,55,14337,Silver
+C0005,Customer 005,ST03,Guntur Market,Guntur,Premium Buyer,33,7199,Silver
+C0006,Customer 006,ST03,Guntur Market,Guntur,Personal Care Shopper,26,3001,Silver
+C0007,Customer 007,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,51,1920,Platinum
+C0008,Customer 008,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,21,12608,Silver
+C0009,Customer 009,ST01,Vijayawada Central,Vijayawada,Regular Household,46,3112,Silver
+C0010,Customer 010,ST02,Hyderabad North,Hyderabad,Premium Buyer,53,14795,Platinum
+C0011,Customer 011,ST01,Vijayawada Central,Vijayawada,Value Seeker,47,15177,Silver
+C0012,Customer 012,ST02,Hyderabad North,Hyderabad,Value Seeker,18,11845,Silver
+C0013,Customer 013,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,30,8581,Silver
+C0014,Customer 014,ST01,Vijayawada Central,Vijayawada,Personal Care Shopper,23,5762,Gold
+C0015,Customer 015,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,37,4273,Silver
+C0016,Customer 016,ST03,Guntur Market,Guntur,Regular Household,38,7964,Silver
+C0017,Customer 017,ST03,Guntur Market,Guntur,Snack Lover,58,2914,Platinum
+C0018,Customer 018,ST01,Vijayawada Central,Vijayawada,Personal Care Shopper,30,1211,Silver
+C0019,Customer 019,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,37,7184,Gold
+C0020,Customer 020,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,48,10412,Silver
+C0021,Customer 021,ST02,Hyderabad North,Hyderabad,Value Seeker,48,7506,Silver
+C0022,Customer 022,ST03,Guntur Market,Guntur,Regular Household,64,2945,Silver
+C0023,Customer 023,ST03,Guntur Market,Guntur,Value Seeker,33,13796,Silver
+C0024,Customer 024,ST02,Hyderabad North,Hyderabad,Snack Lover,19,2124,Silver
+C0025,Customer 025,ST02,Hyderabad North,Hyderabad,Regular Household,22,10755,Gold
+C0026,Customer 026,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,22,15266,Platinum
+C0027,Customer 027,ST03,Guntur Market,Guntur,Premium Buyer,45,6760,Silver
+C0028,Customer 028,ST01,Vijayawada Central,Vijayawada,Value Seeker,61,4784,Silver
+C0029,Customer 029,ST03,Guntur Market,Guntur,Snack Lover,32,4715,Silver
+C0030,Customer 030,ST02,Hyderabad North,Hyderabad,Premium Buyer,46,11731,Platinum
+C0031,Customer 031,ST02,Hyderabad North,Hyderabad,Premium Buyer,36,13082,Gold
+C0032,Customer 032,ST01,Vijayawada Central,Vijayawada,Value Seeker,38,3869,Silver
+C0033,Customer 033,ST03,Guntur Market,Guntur,Premium Buyer,47,15002,Silver
+C0034,Customer 034,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,53,14352,Gold
+C0035,Customer 035,ST02,Hyderabad North,Hyderabad,Premium Buyer,58,10059,Platinum
+C0036,Customer 036,ST03,Guntur Market,Guntur,Premium Buyer,60,1890,Gold
+C0037,Customer 037,ST03,Guntur Market,Guntur,Personal Care Shopper,64,2080,Silver
+C0038,Customer 038,ST03,Guntur Market,Guntur,Value Seeker,39,4913,Silver
+C0039,Customer 039,ST02,Hyderabad North,Hyderabad,Premium Buyer,21,6889,Silver
+C0040,Customer 040,ST02,Hyderabad North,Hyderabad,Regular Household,32,11428,Silver
+C0041,Customer 041,ST01,Vijayawada Central,Vijayawada,Personal Care Shopper,47,14532,Silver
+C0042,Customer 042,ST01,Vijayawada Central,Vijayawada,Snack Lover,30,15454,Gold
+C0043,Customer 043,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,32,13059,Silver
+C0044,Customer 044,ST02,Hyderabad North,Hyderabad,Snack Lover,33,7381,Silver
+C0045,Customer 045,ST04,Visakhapatnam City,Visakhapatnam,Premium Buyer,43,5110,Silver
+C0046,Customer 046,ST02,Hyderabad North,Hyderabad,Premium Buyer,39,9434,Silver
+C0047,Customer 047,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,41,12988,Gold
+C0048,Customer 048,ST04,Visakhapatnam City,Visakhapatnam,Premium Buyer,65,3596,Platinum
+C0049,Customer 049,ST02,Hyderabad North,Hyderabad,Premium Buyer,63,7980,Gold
+C0050,Customer 050,ST03,Guntur Market,Guntur,Premium Buyer,54,14888,Silver
+C0051,Customer 051,ST02,Hyderabad North,Hyderabad,Premium Buyer,52,6158,Silver
+C0052,Customer 052,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,20,14546,Platinum
+C0053,Customer 053,ST01,Vijayawada Central,Vijayawada,Premium Buyer,28,13686,Silver
+C0054,Customer 054,ST01,Vijayawada Central,Vijayawada,Premium Buyer,65,9396,Gold
+C0055,Customer 055,ST02,Hyderabad North,Hyderabad,Value Seeker,24,12776,Silver
+C0056,Customer 056,ST02,Hyderabad North,Hyderabad,Value Seeker,55,4455,Silver
+C0057,Customer 057,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,31,13356,Gold
+C0058,Customer 058,ST03,Guntur Market,Guntur,Premium Buyer,25,7397,Silver
+C0059,Customer 059,ST01,Vijayawada Central,Vijayawada,Snack Lover,26,9517,Silver
+C0060,Customer 060,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,23,1179,Gold
+C0061,Customer 061,ST02,Hyderabad North,Hyderabad,Snack Lover,53,11585,Gold
+C0062,Customer 062,ST01,Vijayawada Central,Vijayawada,Snack Lover,65,14864,Gold
+C0063,Customer 063,ST03,Guntur Market,Guntur,Premium Buyer,18,3073,Silver
+C0064,Customer 064,ST01,Vijayawada Central,Vijayawada,Premium Buyer,60,13425,Gold
+C0065,Customer 065,ST02,Hyderabad North,Hyderabad,Regular Household,61,14829,Silver
+C0066,Customer 066,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,42,12751,Silver
+C0067,Customer 067,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,61,14432,Gold
+C0068,Customer 068,ST01,Vijayawada Central,Vijayawada,Value Seeker,58,13866,Silver
+C0069,Customer 069,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,58,15892,Gold
+C0070,Customer 070,ST02,Hyderabad North,Hyderabad,Regular Household,38,10345,Silver
+C0071,Customer 071,ST01,Vijayawada Central,Vijayawada,Snack Lover,48,5429,Platinum
+C0072,Customer 072,ST01,Vijayawada Central,Vijayawada,Snack Lover,45,14947,Silver
+C0073,Customer 073,ST01,Vijayawada Central,Vijayawada,Premium Buyer,40,1429,Silver
+C0074,Customer 074,ST02,Hyderabad North,Hyderabad,Value Seeker,20,8957,Gold
+C0075,Customer 075,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,50,12034,Silver
+C0076,Customer 076,ST02,Hyderabad North,Hyderabad,Snack Lover,41,1323,Silver
+C0077,Customer 077,ST03,Guntur Market,Guntur,Personal Care Shopper,20,11730,Gold
+C0078,Customer 078,ST01,Vijayawada Central,Vijayawada,Value Seeker,36,9222,Gold
+C0079,Customer 079,ST01,Vijayawada Central,Vijayawada,Snack Lover,65,7241,Gold
+C0080,Customer 080,ST01,Vijayawada Central,Vijayawada,Premium Buyer,25,2536,Platinum
+C0081,Customer 081,ST03,Guntur Market,Guntur,Snack Lover,26,7173,Silver
+C0082,Customer 082,ST01,Vijayawada Central,Vijayawada,Value Seeker,19,12003,Platinum
+C0083,Customer 083,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,45,9477,Gold
+C0084,Customer 084,ST02,Hyderabad North,Hyderabad,Premium Buyer,47,8138,Silver
+C0085,Customer 085,ST03,Guntur Market,Guntur,Snack Lover,41,13500,Gold
+C0086,Customer 086,ST04,Visakhapatnam City,Visakhapatnam,Premium Buyer,22,3217,Silver
+C0087,Customer 087,ST01,Vijayawada Central,Vijayawada,Value Seeker,59,9263,Silver
+C0088,Customer 088,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,20,9528,Gold
+C0089,Customer 089,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,56,9291,Silver
+C0090,Customer 090,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,30,5767,Silver
+C0091,Customer 091,ST01,Vijayawada Central,Vijayawada,Value Seeker,20,7252,Silver
+C0092,Customer 092,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,54,7183,Gold
+C0093,Customer 093,ST03,Guntur Market,Guntur,Value Seeker,39,1275,Silver
+C0094,Customer 094,ST01,Vijayawada Central,Vijayawada,Regular Household,60,6719,Silver
+C0095,Customer 095,ST02,Hyderabad North,Hyderabad,Value Seeker,56,4120,Silver
+C0096,Customer 096,ST02,Hyderabad North,Hyderabad,Snack Lover,26,11365,Silver
+C0097,Customer 097,ST01,Vijayawada Central,Vijayawada,Snack Lover,19,15896,Silver
+C0098,Customer 098,ST02,Hyderabad North,Hyderabad,Premium Buyer,37,1524,Gold
+C0099,Customer 099,ST02,Hyderabad North,Hyderabad,Premium Buyer,24,11615,Silver
+C0100,Customer 100,ST03,Guntur Market,Guntur,Personal Care Shopper,33,3104,Silver
+C0101,Customer 101,ST04,Visakhapatnam City,Visakhapatnam,Snack Lover,35,14610,Silver
+C0102,Customer 102,ST01,Vijayawada Central,Vijayawada,Value Seeker,47,4775,Gold
+C0103,Customer 103,ST01,Vijayawada Central,Vijayawada,Regular Household,60,9095,Silver
+C0104,Customer 104,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,61,12365,Platinum
+C0105,Customer 105,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,57,11339,Silver
+C0106,Customer 106,ST03,Guntur Market,Guntur,Snack Lover,62,10019,Silver
+C0107,Customer 107,ST04,Visakhapatnam City,Visakhapatnam,Value Seeker,21,15215,Gold
+C0108,Customer 108,ST04,Visakhapatnam City,Visakhapatnam,Personal Care Shopper,52,3544,Silver
+C0109,Customer 109,ST02,Hyderabad North,Hyderabad,Snack Lover,30,10195,Gold
+C0110,Customer 110,ST03,Guntur Market,Guntur,Snack Lover,23,7187,Silver
+C0111,Customer 111,ST03,Guntur Market,Guntur,Regular Household,38,11577,Silver
+C0112,Customer 112,ST01,Vijayawada Central,Vijayawada,Snack Lover,53,7294,Gold
+C0113,Customer 113,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,62,8451,Silver
+C0114,Customer 114,ST03,Guntur Market,Guntur,Regular Household,44,3356,Silver
+C0115,Customer 115,ST03,Guntur Market,Guntur,Premium Buyer,45,13823,Gold
+C0116,Customer 116,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,41,1234,Silver
+C0117,Customer 117,ST01,Vijayawada Central,Vijayawada,Snack Lover,57,14017,Silver
+C0118,Customer 118,ST04,Visakhapatnam City,Visakhapatnam,Regular Household,56,6203,Gold
+C0119,Customer 119,ST02,Hyderabad North,Hyderabad,Personal Care Shopper,26,2580,Gold
+C0120,Customer 120,ST04,Visakhapatnam City,Visakhapatnam,Premium Buyer,29,3962,Silver

@@ -1,0 +1,81 @@
+store_id,store_name,city,product_id,product_name,category,selling_price_inr,unit_cost_inr,stock_on_hand,avg_daily_units_sold,reorder_level
+ST01,Vijayawada Central,Vijayawada,P001,Shampoo 180ml,Personal Care,120,72,190,3,80
+ST01,Vijayawada Central,Vijayawada,P002,Face Wash 100ml,Personal Care,180,108,117,16,64
+ST01,Vijayawada Central,Vijayawada,P003,Toothpaste 150g,Personal Care,95,58,62,5,25
+ST01,Vijayawada Central,Vijayawada,P004,Bath Soap Pack,Personal Care,85,51,63,11,44
+ST01,Vijayawada Central,Vijayawada,P005,Hair Oil 200ml,Personal Care,145,88,167,5,15
+ST01,Vijayawada Central,Vijayawada,P006,Rice 5kg,Grocery,650,520,128,7,21
+ST01,Vijayawada Central,Vijayawada,P007,Toor Dal 1kg,Grocery,165,132,152,11,66
+ST01,Vijayawada Central,Vijayawada,P008,Cooking Oil 1L,Grocery,155,126,172,5,20
+ST01,Vijayawada Central,Vijayawada,P009,Wheat Flour 5kg,Grocery,280,224,44,8,48
+ST01,Vijayawada Central,Vijayawada,P010,Sugar 1kg,Grocery,52,42,209,15,60
+ST01,Vijayawada Central,Vijayawada,P011,Salted Biscuits,Snacks,30,18,110,9,54
+ST01,Vijayawada Central,Vijayawada,P012,Potato Chips,Snacks,25,14,212,16,96
+ST01,Vijayawada Central,Vijayawada,P013,Chocolate Bar,Snacks,40,24,109,5,25
+ST01,Vijayawada Central,Vijayawada,P014,Namkeen 200g,Snacks,65,39,185,16,48
+ST01,Vijayawada Central,Vijayawada,P015,Cookies Pack,Snacks,55,33,144,11,66
+ST01,Vijayawada Central,Vijayawada,P016,Detergent 1kg,Home Care,190,133,154,10,60
+ST01,Vijayawada Central,Vijayawada,P017,Dishwash Liquid,Home Care,110,72,48,15,60
+ST01,Vijayawada Central,Vijayawada,P018,Floor Cleaner 1L,Home Care,145,95,140,14,84
+ST01,Vijayawada Central,Vijayawada,P019,Toilet Cleaner,Home Care,125,82,33,3,15
+ST01,Vijayawada Central,Vijayawada,P020,Scrub Pad Pack,Home Care,35,20,85,4,16
+ST02,Hyderabad North,Hyderabad,P001,Shampoo 180ml,Personal Care,120,72,205,4,24
+ST02,Hyderabad North,Hyderabad,P002,Face Wash 100ml,Personal Care,180,108,58,11,66
+ST02,Hyderabad North,Hyderabad,P003,Toothpaste 150g,Personal Care,95,58,158,10,50
+ST02,Hyderabad North,Hyderabad,P004,Bath Soap Pack,Personal Care,85,51,100,7,42
+ST02,Hyderabad North,Hyderabad,P005,Hair Oil 200ml,Personal Care,145,88,144,9,45
+ST02,Hyderabad North,Hyderabad,P006,Rice 5kg,Grocery,650,520,12,15,60
+ST02,Hyderabad North,Hyderabad,P007,Toor Dal 1kg,Grocery,165,132,117,11,44
+ST02,Hyderabad North,Hyderabad,P008,Cooking Oil 1L,Grocery,155,126,140,6,24
+ST02,Hyderabad North,Hyderabad,P009,Wheat Flour 5kg,Grocery,280,224,166,16,80
+ST02,Hyderabad North,Hyderabad,P010,Sugar 1kg,Grocery,52,42,64,13,78
+ST02,Hyderabad North,Hyderabad,P011,Salted Biscuits,Snacks,30,18,44,12,36
+ST02,Hyderabad North,Hyderabad,P012,Potato Chips,Snacks,25,14,35,3,18
+ST02,Hyderabad North,Hyderabad,P013,Chocolate Bar,Snacks,40,24,61,15,90
+ST02,Hyderabad North,Hyderabad,P014,Namkeen 200g,Snacks,65,39,61,5,15
+ST02,Hyderabad North,Hyderabad,P015,Cookies Pack,Snacks,55,33,131,16,96
+ST02,Hyderabad North,Hyderabad,P016,Detergent 1kg,Home Care,190,133,156,7,28
+ST02,Hyderabad North,Hyderabad,P017,Dishwash Liquid,Home Care,110,72,182,13,39
+ST02,Hyderabad North,Hyderabad,P018,Floor Cleaner 1L,Home Care,145,95,213,16,80
+ST02,Hyderabad North,Hyderabad,P019,Toilet Cleaner,Home Care,125,82,116,6,36
+ST02,Hyderabad North,Hyderabad,P020,Scrub Pad Pack,Home Care,35,20,75,3,15
+ST03,Guntur Market,Guntur,P001,Shampoo 180ml,Personal Care,120,72,166,7,35
+ST03,Guntur Market,Guntur,P002,Face Wash 100ml,Personal Care,180,108,151,10,60
+ST03,Guntur Market,Guntur,P003,Toothpaste 150g,Personal Care,95,58,163,17,85
+ST03,Guntur Market,Guntur,P004,Bath Soap Pack,Personal Care,85,51,183,6,24
+ST03,Guntur Market,Guntur,P005,Hair Oil 200ml,Personal Care,145,88,107,7,28
+ST03,Guntur Market,Guntur,P006,Rice 5kg,Grocery,650,520,178,8,40
+ST03,Guntur Market,Guntur,P007,Toor Dal 1kg,Grocery,165,132,161,9,45
+ST03,Guntur Market,Guntur,P008,Cooking Oil 1L,Grocery,155,126,203,9,27
+ST03,Guntur Market,Guntur,P009,Wheat Flour 5kg,Grocery,280,224,131,10,50
+ST03,Guntur Market,Guntur,P010,Sugar 1kg,Grocery,52,42,127,15,45
+ST03,Guntur Market,Guntur,P011,Salted Biscuits,Snacks,30,18,95,9,60
+ST03,Guntur Market,Guntur,P012,Potato Chips,Snacks,25,14,107,17,68
+ST03,Guntur Market,Guntur,P013,Chocolate Bar,Snacks,40,24,175,14,84
+ST03,Guntur Market,Guntur,P014,Namkeen 200g,Snacks,65,39,120,10,30
+ST03,Guntur Market,Guntur,P015,Cookies Pack,Snacks,55,33,59,4,20
+ST03,Guntur Market,Guntur,P016,Detergent 1kg,Home Care,190,133,154,16,48
+ST03,Guntur Market,Guntur,P017,Dishwash Liquid,Home Care,110,72,192,4,12
+ST03,Guntur Market,Guntur,P018,Floor Cleaner 1L,Home Care,145,95,154,10,40
+ST03,Guntur Market,Guntur,P019,Toilet Cleaner,Home Care,125,82,143,12,72
+ST03,Guntur Market,Guntur,P020,Scrub Pad Pack,Home Care,35,20,78,12,48
+ST04,Visakhapatnam City,Visakhapatnam,P001,Shampoo 180ml,Personal Care,120,72,37,12,72
+ST04,Visakhapatnam City,Visakhapatnam,P002,Face Wash 100ml,Personal Care,180,108,119,9,27
+ST04,Visakhapatnam City,Visakhapatnam,P003,Toothpaste 150g,Personal Care,95,58,54,5,20
+ST04,Visakhapatnam City,Visakhapatnam,P004,Bath Soap Pack,Personal Care,85,51,161,13,65
+ST04,Visakhapatnam City,Visakhapatnam,P005,Hair Oil 200ml,Personal Care,145,88,191,13,39
+ST04,Visakhapatnam City,Visakhapatnam,P006,Rice 5kg,Grocery,650,520,192,3,9
+ST04,Visakhapatnam City,Visakhapatnam,P007,Toor Dal 1kg,Grocery,165,132,68,5,25
+ST04,Visakhapatnam City,Visakhapatnam,P008,Cooking Oil 1L,Grocery,155,126,80,7,72
+ST04,Visakhapatnam City,Visakhapatnam,P009,Wheat Flour 5kg,Grocery,280,224,43,3,9
+ST04,Visakhapatnam City,Visakhapatnam,P010,Sugar 1kg,Grocery,52,42,140,5,30
+ST04,Visakhapatnam City,Visakhapatnam,P011,Salted Biscuits,Snacks,30,18,199,16,64
+ST04,Visakhapatnam City,Visakhapatnam,P012,Potato Chips,Snacks,25,14,209,13,78
+ST04,Visakhapatnam City,Visakhapatnam,P013,Chocolate Bar,Snacks,40,24,33,15,90
+ST04,Visakhapatnam City,Visakhapatnam,P014,Namkeen 200g,Snacks,65,39,196,5,25
+ST04,Visakhapatnam City,Visakhapatnam,P015,Cookies Pack,Snacks,55,33,71,15,60
+ST04,Visakhapatnam City,Visakhapatnam,P016,Detergent 1kg,Home Care,190,133,84,8,48
+ST04,Visakhapatnam City,Visakhapatnam,P017,Dishwash Liquid,Home Care,110,72,108,4,12
+ST04,Visakhapatnam City,Visakhapatnam,P018,Floor Cleaner 1L,Home Care,145,95,125,3,15
+ST04,Visakhapatnam City,Visakhapatnam,P019,Toilet Cleaner,Home Care,125,82,127,12,36
+ST04,Visakhapatnam City,Visakhapatnam,P020,Scrub Pad Pack,Home Care,35,20,215,6,18
